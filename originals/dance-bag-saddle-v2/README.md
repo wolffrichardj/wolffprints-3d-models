@@ -7,7 +7,7 @@ A drop-on mount for a removable nameplate on a dance bag garment rail. The optio
 - Rail reference measurements are 26.46 mm across and 29.73–29.85 mm tall. The measured section has rounded edges.
 - The open channel is 27.25 mm wide and its arms extend 28.5 mm below the rail seat.
 - The screw axis is 14.9 mm below the seat. The front arm is 6.5 mm thick.
-- The blind socket accepts a 4.6 × 5.4 mm rectangular post. The older [through-slot design](../dance_bag_nameplate/) uses a different interface.
+- The blind socket measures 5.0 × 5.8 mm in the model. The [Alice nameplate kit](alice/) uses a 4.85 × 5.65 mm stem selected from samples fitted in the printed saddle. The older [through-slot design](../dance_bag_nameplate/) uses a different interface.
 
 ## Print and fit
 
