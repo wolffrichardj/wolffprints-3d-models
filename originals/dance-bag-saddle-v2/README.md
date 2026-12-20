@@ -13,7 +13,7 @@ A drop-on mount for a removable nameplate on a dance bag garment rail. The optio
 
 Open `saddle-and-thumb-screw.3mf` in Bambu Studio for the two parts on one plate. The project uses a P1S with a 0.4 mm nozzle, textured PEI, 0.16 mm layers and PETG. Both parts sliced without supports. Use the separate STL files for another slicer.
 
-Seat the mount on a clear section of rail before snugging the screw by hand. Loosen it until the tip clears before lifting the mount off. Check that the cooled saddle clears the bag fabric and rack joints, and that the screw turns freely. The revised physical fit is pending.
+Seat the mount on a clear section of rail before snugging the screw by hand. Loosen it until the tip clears before lifting the mount off. Check that the cooled saddle clears the bag fabric and rack joints, and that the screw turns freely. The maker reported that the revised saddle fits the test rail much better than the first print.
 
 ## Files
 
